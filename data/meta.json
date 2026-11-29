@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T11:22:06.879Z",
-  "total": 64,
+  "generatedAt": "2026-11-29T19:49:26.696Z",
+  "total": 63,
   "byGame": {
     "cs2": 18,
-    "f1": 25,
     "lol": 12,
+    "f1": 24,
     "valorant": 9
   },
   "sources": [
@@ -38,7 +38,7 @@
       "label": "F1",
       "ok": true,
       "degraded": false,
-      "count": 25,
+      "count": 24,
       "error": ""
     }
   ]
