@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-30T02:23:04.178Z",
-  "total": 60,
+  "generatedAt": "2026-11-30T12:48:42.382Z",
+  "total": 59,
   "byGame": {
-    "cs2": 18,
     "lol": 10,
     "f1": 23,
+    "cs2": 17,
     "valorant": 9
   },
   "sources": [
@@ -30,7 +30,7 @@
       "label": "CS2 S级/S+/Major",
       "ok": true,
       "degraded": false,
-      "count": 18,
+      "count": 17,
       "error": ""
     },
     {
