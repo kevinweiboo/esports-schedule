@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T15:02:06.179Z",
-  "total": 52,
+  "generatedAt": "2026-12-05T23:43:21.154Z",
+  "total": 51,
   "byGame": {
     "cs2": 18,
-    "lol": 5,
     "f1": 20,
+    "lol": 4,
     "valorant": 9
   },
   "sources": [
@@ -14,7 +14,7 @@
       "label": "英雄联盟 LPL/LCK/国际赛",
       "ok": true,
       "degraded": false,
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
