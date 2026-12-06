@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-06T15:02:15.089Z",
-  "total": 51,
+  "generatedAt": "2026-12-06T23:49:29.691Z",
+  "total": 49,
   "byGame": {
     "cs2": 18,
-    "f1": 20,
-    "lol": 4,
-    "valorant": 9
+    "f1": 18,
+    "lol": 3,
+    "valorant": 10
   },
   "sources": [
     {
@@ -14,7 +14,7 @@
       "label": "英雄联盟 LPL/LCK/国际赛",
       "ok": true,
       "degraded": false,
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -22,7 +22,7 @@
       "label": "瓦洛兰特 VCT",
       "ok": true,
       "degraded": false,
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,7 +38,7 @@
       "label": "F1",
       "ok": true,
       "degraded": false,
-      "count": 20,
+      "count": 18,
       "error": ""
     }
   ]
