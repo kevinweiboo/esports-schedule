@@ -1,11 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T18:19:41.338Z",
-  "total": 43,
+  "generatedAt": "2026-12-15T15:12:56.270Z",
+  "total": 41,
   "byGame": {
-    "cs2": 17,
-    "lol": 1,
     "f1": 15,
+    "cs2": 16,
     "valorant": 10
   },
   "sources": [
@@ -13,8 +12,8 @@
       "key": "lol",
       "label": "英雄联盟 LPL/LCK/国际赛",
       "ok": true,
-      "degraded": false,
-      "count": 1,
+      "degraded": true,
+      "count": 0,
       "error": ""
     },
     {
@@ -30,7 +29,7 @@
       "label": "CS2 S级/S+/Major",
       "ok": true,
       "degraded": false,
-      "count": 17,
+      "count": 16,
       "error": ""
     },
     {
