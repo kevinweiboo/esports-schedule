@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T15:12:56.270Z",
+  "generatedAt": "2026-12-16T08:18:32.314Z",
   "total": 41,
   "byGame": {
     "f1": 15,
@@ -12,7 +12,7 @@
       "key": "lol",
       "label": "英雄联盟 LPL/LCK/国际赛",
       "ok": true,
-      "degraded": true,
+      "degraded": false,
       "count": 0,
       "error": ""
     },
