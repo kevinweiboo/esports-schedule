@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T02:31:03.923Z",
-  "total": 37,
+  "generatedAt": "2026-12-22T09:45:34.624Z",
+  "total": 36,
   "byGame": {
-    "f1": 11,
     "cs2": 16,
+    "f1": 10,
     "valorant": 10
   },
   "sources": [
@@ -37,7 +37,7 @@
       "label": "F1",
       "ok": true,
       "degraded": false,
-      "count": 11,
+      "count": 10,
       "error": ""
     }
   ]
