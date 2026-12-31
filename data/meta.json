@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T10:03:17.057Z",
-  "total": 29,
+  "generatedAt": "2026-12-31T19:23:33.109Z",
+  "total": 28,
   "byGame": {
-    "cs2": 14,
+    "cs2": 13,
     "f1": 5,
     "valorant": 10
   },
@@ -29,7 +29,7 @@
       "label": "CS2 S级/S+/Major",
       "ok": true,
       "degraded": false,
-      "count": 14,
+      "count": 13,
       "error": ""
     },
     {
