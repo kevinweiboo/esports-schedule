@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T01:46:08.216Z",
+  "generatedAt": "2027-01-01T10:34:08.194Z",
   "total": 23,
   "byGame": {
     "cs2": 13,
@@ -35,7 +35,7 @@
       "key": "f1",
       "label": "F1",
       "ok": true,
-      "degraded": true,
+      "degraded": false,
       "count": 0,
       "error": ""
     }
